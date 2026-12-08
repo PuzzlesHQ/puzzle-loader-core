@@ -21,19 +21,23 @@ String envRepo = System.getenv("MAVEN_REPO")
 String mavenRepo = envRepo != null ? envRepo : "releases"
 
 repositories {
+    mavenCentral()
     maven {
         name = 'Jitpack'
         url "https://jitpack.io" 
     }
     maven {
-        name = 'MixinSquared'
+        name = 'Enjarai Mirror'
+        url "https://maven.enjarai.dev/mirrors"
+    }
+    maven {
+        name = 'Bawnorton Maven'
         url "https://maven.bawnorton.com/releases" 
     }
     maven {
-        name = 'PuzzlesHq'
+        name = 'PuzzlesHq Maven'
         url "https://maven.puzzleshq.dev/releases/"
     }
-    mavenCentral()
 }
 
 java {
